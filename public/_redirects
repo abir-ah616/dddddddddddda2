@@ -1,0 +1,5 @@
+# Netlify redirects for Single Page Application (SPA)
+# This ensures that all routes are handled by the React app
+# and prevents 404 errors when refreshing pages
+
+/*    /index.html   200
